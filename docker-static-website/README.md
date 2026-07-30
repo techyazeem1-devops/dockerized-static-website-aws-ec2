@@ -180,6 +180,9 @@ The static website is successfully deployed on AWS EC2 using Docker containeriza
 - Enable HTTPS using SSL certificate
 - Implement CI/CD pipeline using Jenkins
 - Add automated Docker image deployment
+## Live Demo Screenshot
+
+![Live Website](screenshots/website-live.png)
 
 ## Author
 
